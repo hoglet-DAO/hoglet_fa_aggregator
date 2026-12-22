@@ -1,0 +1,31 @@
+[package]
+name = "hoglet_fa_aggregator"
+version = "1.0.0"
+authors = ["Hoglet DAO"]
+
+[addresses]
+# Replace with the deployment address before publishing.
+hoglet_agg = "0xbcf89a94faa48a54e4ff645fb86db24c3954488e97f97a20bb7955b7a150f072"
+HOGL = "0x2ff2ca7683cde2e2d4acb53c3e1c52114b4f8a80a86bac2a065a6d487436ac1d"
+
+[dependencies.SupraFramework]
+git = "https://github.com/Entropy-Foundation/aptos-core.git"
+rev = "dev"
+subdir = "aptos-move/framework/supra-framework"
+
+[dependencies.amm]
+git = "https://github.com/hoglet-DAO/amm_contracts.git"
+rev = "main"
+subdir = "mainnet"
+
+[dependencies.AtmosSwap]
+git = "https://github.com/hoglet-DAO/supra-ecosystem.git"
+rev = "main"
+subdir = "atmos/liquidity_pool_and_launchpad"
+
+[dependencies.DexlynClmm]
+git = "https://github.com/hoglet-DAO/supra-ecosystem.git"
+rev = "main"
+subdir = "dexlyn/clmm/DexlynClmm"
+
+[dev-dependencies]
