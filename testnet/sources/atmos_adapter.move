@@ -1,7 +1,7 @@
 module hoglet_agg::atmos_adapter {
     use supra_framework::fungible_asset::{Metadata, FungibleAsset};
     use supra_framework::object::{Self, Object};
-    use atmos_swap::liquidity_pool::{Self, Pool};
+    use atmos::liquidity_pool::{Self, Pool};
 
     /// Executes a single-hop exact-in FA swap on an Atmos stable pool.
     public fun swap_fa_stable(
